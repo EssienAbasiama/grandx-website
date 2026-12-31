@@ -1,8 +1,8 @@
 {
   "app/page.tsx -> lenis": {
-    "id": 4108,
+    "id": "app/page.tsx -> lenis",
     "files": [
-      "static/chunks/108.178b341a7c187227.js"
+      "static/chunks/_app-pages-browser_node_modules_lenis_dist_lenis_mjs.js"
     ]
   }
 }
