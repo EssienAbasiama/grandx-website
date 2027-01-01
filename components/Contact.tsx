@@ -203,7 +203,7 @@ export default function Contact() {
                 Message Received.
               </h3>
               <p className="font-body text-white/40 text-sm">
-                We'll be in touch within 24 hours. Looking forward to working with you.
+                We'll be in touch within 24 hours. Looking forward to working with you
               </p>
             </motion.div>
           )}
